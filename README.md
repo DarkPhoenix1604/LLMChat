@@ -1,4 +1,11 @@
-# cf_ai_memory_chat — "Recall"
+# Recall — Voice and Chat AI Assistant with Memory
+
+**Live demo:** https://cf-ai-memory-chat.aadityapahariya1604.workers.dev/
+
+**Stack:** Cloudflare Workers · Workers AI (Llama 3.3 70B, Deepgram Nova 3 + Aura 2) · Durable Objects with SQLite · Cloudflare Workflows · TypeScript
+
+**Run locally:** `npm install && npm run dev` → http://localhost:8787 (full instructions under [Running it](#running-it) below).
+
 
 An AI chat assistant built entirely on Cloudflare that **remembers you**. Every conversation lives in its own Durable Object, replies stream from **Llama 3.3 70B on Workers AI**, and a **Cloudflare Workflow** runs in the background to distill the chat into long-term memory (a running summary plus a list of facts about the user). That memory is fed back into the system prompt on every turn.
 
